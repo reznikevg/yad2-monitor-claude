@@ -479,7 +479,7 @@
       "url": "https://www.yad2.co.il/item/6mzhg539",
       "hash": "9c7d9e2db26ccd570586cbdeb9715e61",
       "firstSeen": "2026-11-03 12:15:37",
-      "lastSeen": "2026-12-03 08:12:24",
+      "lastSeen": "2026-12-04 05:56:52",
       "active": true,
       "category": "realestate",
       "seller_type": "private"
@@ -518,10 +518,28 @@
       "hash": "1bef606ba40c24543254d6a660317437",
       "firstSeen": "2026-12-03 03:41:24",
       "lastSeen": "2026-12-03 08:12:24",
+      "active": false
+    },
+    "57844564": {
+      "id": "57844564",
+      "category": "realestate",
+      "price": 0,
+      "rooms": "4",
+      "floor": "6",
+      "sqm": "112",
+      "prop_type": "דירה",
+      "tags": "",
+      "address": "יהושע חנקין, חולון (אגרובנק)",
+      "description": "",
+      "seller_type": "private",
+      "url": "https://www.yad2.co.il/item/zmyme2pt",
+      "hash": "239379ab8ec856226427bc1d7cf74108",
+      "firstSeen": "2026-12-04 05:56:52",
+      "lastSeen": "2026-12-04 05:56:52",
       "active": true
     }
   },
-  "lastCheck": "2026-12-03 08:12:24",
+  "lastCheck": "2026-12-04 05:56:52",
   "consecutiveFailures": 0,
   "activeCount": 2
 }
