@@ -479,7 +479,7 @@
       "url": "https://www.yad2.co.il/item/6mzhg539",
       "hash": "9c7d9e2db26ccd570586cbdeb9715e61",
       "firstSeen": "2026-11-03 12:15:37",
-      "lastSeen": "2026-12-04 06:57:05",
+      "lastSeen": "2026-12-04 07:27:10",
       "active": true,
       "category": "realestate",
       "seller_type": "private"
@@ -535,11 +535,11 @@
       "url": "https://www.yad2.co.il/item/zmyme2pt",
       "hash": "239379ab8ec856226427bc1d7cf74108",
       "firstSeen": "2026-12-04 05:56:52",
-      "lastSeen": "2026-12-04 06:57:05",
+      "lastSeen": "2026-12-04 07:27:10",
       "active": true
     }
   },
-  "lastCheck": "2026-12-04 06:57:05",
+  "lastCheck": "2026-12-04 07:27:10",
   "consecutiveFailures": 0,
   "activeCount": 2
 }
