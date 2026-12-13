@@ -480,7 +480,7 @@
       "hash": "9c7d9e2db26ccd570586cbdeb9715e61",
       "firstSeen": "2026-11-03 12:15:37",
       "lastSeen": "2026-12-12 16:45:32",
-      "active": true,
+      "active": false,
       "category": "realestate",
       "seller_type": "private"
     },
@@ -537,9 +537,27 @@
       "firstSeen": "2026-12-04 05:56:52",
       "lastSeen": "2026-12-04 07:57:15",
       "active": false
+    },
+    "57875096": {
+      "id": "57875096",
+      "category": "realestate",
+      "price": 9000,
+      "rooms": "5",
+      "floor": "5",
+      "sqm": "125",
+      "prop_type": "דירה",
+      "tags": "",
+      "address": "יהושע חנקין 13, חולון (אגרובנק)",
+      "description": "",
+      "seller_type": "private",
+      "url": "https://www.yad2.co.il/item/2vny81jh",
+      "hash": "747ae426f48a2a16761a5cd3c0a5ac80",
+      "firstSeen": "2026-12-13 04:10:35",
+      "lastSeen": "2026-12-13 04:10:35",
+      "active": true
     }
   },
-  "lastCheck": "2026-12-12 16:45:32",
+  "lastCheck": "2026-12-13 04:10:35",
   "consecutiveFailures": 0,
   "activeCount": 1
 }
