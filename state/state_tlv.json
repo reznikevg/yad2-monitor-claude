@@ -558,6 +558,6 @@
     }
   },
   "lastCheck": "2026-12-29 03:53:24",
-  "consecutiveFailures": 0,
+  "consecutiveFailures": 10,
   "activeCount": 1
 }
