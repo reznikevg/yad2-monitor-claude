@@ -553,11 +553,29 @@
       "url": "https://www.yad2.co.il/item/2vny81jh",
       "hash": "747ae426f48a2a16761a5cd3c0a5ac80",
       "firstSeen": "2026-12-13 04:10:35",
-      "lastSeen": "2026-12-31 20:00:31",
+      "lastSeen": "2026-12-31 20:30:41",
+      "active": true
+    },
+    "57961319": {
+      "id": "57961319",
+      "category": "realestate",
+      "price": 9000,
+      "rooms": "4",
+      "floor": "11",
+      "sqm": "101",
+      "prop_type": "דירה",
+      "tags": "",
+      "address": "יוסף סרלין 36, חולון (אגרובנק)",
+      "description": "",
+      "seller_type": "private",
+      "url": "https://www.yad2.co.il/item/m18c9g5e",
+      "hash": "747985c698621178144648fd4ce37780",
+      "firstSeen": "2026-12-31 20:30:41",
+      "lastSeen": "2026-12-31 20:30:41",
       "active": true
     }
   },
-  "lastCheck": "2026-12-31 20:00:31",
+  "lastCheck": "2026-12-31 20:30:41",
   "consecutiveFailures": 0,
-  "activeCount": 1
+  "activeCount": 2
 }
